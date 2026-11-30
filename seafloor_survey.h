@@ -1,7 +1,3 @@
-/*
- * STUDENT CODE - OPTIONAL - EDIT, REPLACE, OR DELETE
- */
-
 #pragma once
 
 #include <vector>
@@ -11,13 +7,10 @@
 class SeafloorSurvey
 {
 public:
+  explicit SeafloorSurvey(int robot_count);
   void recordDebris(Location location);
   int getSignalStrength(Location location) const;
 
-  // bool hasDebris() const; // EXAMPLE
-
 private:
-  std::vector<Location> debrisLocations; // TOY APPROACH
-
-  // int discoveriesRecorded = 0; // EXAMPLE
+  std::vector<std::vector<int>> debris_by_robot;
 };
